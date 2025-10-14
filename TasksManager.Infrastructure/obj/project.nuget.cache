@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "j1daDTx1dfY=",
+  "dgSpecHash": "+PMymRytb3k=",
   "success": true,
-  "projectFilePath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
+  "projectFilePath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
   "expectedPackageFiles": [
     "/Users/tonymarkzelencov/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/tonymarkzelencov/.nuget/packages/microsoft.bcl.asyncinterfaces/7.0.0/microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",

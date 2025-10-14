@@ -4073,11 +4073,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
+      "projectUniqueName": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
       "projectName": "TasksManager.Infrastructure",
-      "projectPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
+      "projectPath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Infrastructure/TasksManager.Infrastructure.csproj",
       "packagesPath": "/Users/tonymarkzelencov/.nuget/packages/",
-      "outputPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/",
+      "outputPath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Infrastructure/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/tonymarkzelencov/.nuget/NuGet/NuGet.Config"
@@ -4092,8 +4092,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj": {
-              "projectPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj"
+            "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/TasksManager.Domain.csproj": {
+              "projectPath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/TasksManager.Domain.csproj"
             }
           }
         }

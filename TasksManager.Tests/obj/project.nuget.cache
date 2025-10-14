@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xs0wZnpyJaA=",
+  "dgSpecHash": "p47niOWEboM=",
   "success": true,
-  "projectFilePath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Tests/TasksManager.Tests.csproj",
+  "projectFilePath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Tests/TasksManager.Tests.csproj",
   "expectedPackageFiles": [
     "/Users/tonymarkzelencov/.nuget/packages/coverlet.collector/6.0.0/coverlet.collector.6.0.0.nupkg.sha512",
     "/Users/tonymarkzelencov/.nuget/packages/microsoft.codecoverage/18.0.0/microsoft.codecoverage.18.0.0.nupkg.sha512",

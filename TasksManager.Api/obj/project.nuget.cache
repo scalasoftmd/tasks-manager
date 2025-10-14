@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "9lCaZPYclCs=",
+  "dgSpecHash": "fznMhbJlX7w=",
   "success": true,
-  "projectFilePath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Api/TasksManager.Api.csproj",
+  "projectFilePath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Api/TasksManager.Api.csproj",
   "expectedPackageFiles": [
     "/Users/tonymarkzelencov/.nuget/packages/humanizer.core/2.14.1/humanizer.core.2.14.1.nupkg.sha512",
     "/Users/tonymarkzelencov/.nuget/packages/microsoft.aspnetcore.openapi/8.0.18/microsoft.aspnetcore.openapi.8.0.18.nupkg.sha512",

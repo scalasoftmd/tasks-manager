@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj",
+      "projectUniqueName": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/TasksManager.Domain.csproj",
       "projectName": "TasksManager.Domain",
-      "projectPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj",
+      "projectPath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/TasksManager.Domain.csproj",
       "packagesPath": "/Users/tonymarkzelencov/.nuget/packages/",
-      "outputPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/",
+      "outputPath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/tonymarkzelencov/.nuget/NuGet/NuGet.Config"

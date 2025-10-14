@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "rebf8NChbA4=",
+  "dgSpecHash": "5nFmhk/8hmM=",
   "success": true,
-  "projectFilePath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj",
+  "projectFilePath": "/Users/tonymarkzelencov/Desktop/tasks-manager/TasksManager.Domain/TasksManager.Domain.csproj",
   "expectedPackageFiles": [
     "/Users/tonymarkzelencov/.nuget/packages/microsoft.netcore.app.ref/8.0.16/microsoft.netcore.app.ref.8.0.16.nupkg.sha512",
     "/Users/tonymarkzelencov/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.16/microsoft.aspnetcore.app.ref.8.0.16.nupkg.sha512"
