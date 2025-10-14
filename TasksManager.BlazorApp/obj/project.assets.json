@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "TasksManager.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/TasksManager.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/TasksManager.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TasksManager.Domain/1.0.0": {
+      "type": "project",
+      "path": "../TasksManager.Domain/TasksManager.Domain.csproj",
+      "msbuildProject": "../TasksManager.Domain/TasksManager.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "TasksManager.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/Users/tonymarkzelencov/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.BlazorApp/TasksManager.BlazorApp.csproj",
+      "projectName": "TasksManager.BlazorApp",
+      "projectPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.BlazorApp/TasksManager.BlazorApp.csproj",
+      "packagesPath": "/Users/tonymarkzelencov/.nuget/packages/",
+      "outputPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.BlazorApp/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/Users/tonymarkzelencov/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj": {
+              "projectPath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/TasksManager.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.16, 8.0.16]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.osx-arm64",
+            "version": "[8.0.16, 8.0.16]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.16, 8.0.16]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.AspNetCore.App": {
+            "privateAssets": "none"
+          },
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

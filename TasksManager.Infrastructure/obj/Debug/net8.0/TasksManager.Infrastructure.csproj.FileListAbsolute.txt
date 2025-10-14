@@ -1,0 +1,17 @@
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Infrastructure.deps.json
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Infrastructure.runtimeconfig.json
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Infrastructure.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Infrastructure.pdb
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Domain.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/bin/Debug/net8.0/TasksManager.Domain.pdb
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.csproj.AssemblyReference.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.AssemblyInfoInputs.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.AssemblyInfo.cs
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksMan.DA40668B.Up2Date
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/refint/TasksManager.Infrastructure.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.pdb
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/TasksManager.Infrastructure.genruntimeconfig.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Infrastructure/obj/Debug/net8.0/ref/TasksManager.Infrastructure.dll

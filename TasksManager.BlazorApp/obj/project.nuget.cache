@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "mqgbYFhkrqQ=",
+  "success": true,
+  "projectFilePath": "/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.BlazorApp/TasksManager.BlazorApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/tonymarkzelencov/.nuget/packages/microsoft.netcore.app.ref/8.0.16/microsoft.netcore.app.ref.8.0.16.nupkg.sha512",
+    "/Users/tonymarkzelencov/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.16/microsoft.aspnetcore.app.ref.8.0.16.nupkg.sha512",
+    "/Users/tonymarkzelencov/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.16/microsoft.netcore.app.host.osx-arm64.8.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

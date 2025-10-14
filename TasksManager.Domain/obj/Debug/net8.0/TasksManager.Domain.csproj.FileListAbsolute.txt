@@ -1,0 +1,11 @@
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/bin/Debug/net8.0/TasksManager.Domain.deps.json
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/bin/Debug/net8.0/TasksManager.Domain.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/bin/Debug/net8.0/TasksManager.Domain.pdb
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.AssemblyInfoInputs.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.AssemblyInfo.cs
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.csproj.CoreCompileInputs.cache
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/refint/TasksManager.Domain.dll
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/TasksManager.Domain.pdb
+/Users/tonymarkzelencov/Desktop/TasksManager/TasksManager.Domain/obj/Debug/net8.0/ref/TasksManager.Domain.dll

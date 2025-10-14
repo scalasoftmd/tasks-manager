@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TasksManager.BlazorApp/1.0.0": {
+        "dependencies": {
+          "TasksManager.Domain": "1.0.0"
+        },
+        "runtime": {
+          "TasksManager.BlazorApp.dll": {}
+        }
+      },
+      "TasksManager.Domain/1.0.0": {
+        "runtime": {
+          "TasksManager.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TasksManager.BlazorApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TasksManager.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
